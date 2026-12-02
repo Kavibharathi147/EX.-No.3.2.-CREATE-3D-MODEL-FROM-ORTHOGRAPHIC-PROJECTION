@@ -1,50 +1,55 @@
-# EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
-## AIM:
+EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
+
+
+AIM:
 To create a 3D model from given orthographic projection.
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
-2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+REQUIREMENTS:
+ * Autodesk Fusion 360
+ * Windows 10
+ * 16 GB of RAM (integrated graphics recommend 1 GB or more)
+ * 2.5 Mbps or faster download; 500 Kbps or faster upload
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+PROCEDURE:
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+ * Open Autodesk Fusion 360, create a new design file (Ctrl + N), verify that the document units are set to Millimeter (mm) under Document Settings, and select the Create Sketch icon.
+<img width="477" height="691" alt="Screenshot 2026-11-18 091325" src="https://github.com/user-attachments/assets/8b1b5b35-d4b8-452a-ad00-908f75f21f07" />
 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+ * Select the XY (Top) Plane for sketching the base flange profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+ * Use sketching features (Center to Center Slot and Center Diameter Circle) to draw the base slot with a center-to-center distance of 300 mm, outer radius R60 mm (total length 420 mm), and two inner through-holes of diameter Ø40 mm at the centers.
+<img width="532" height="297" alt="Screenshot 2026-11-18 091413" src="https://github.com/user-attachments/assets/a04d0fdd-3083-4360-adf7-06cf12c61b9e" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
-## OUTPUT:
+ * Use sketch modifying features (Trim, Mirror, Dimension, and Constraints) to refine and fully constrain the base flange geometry.
+<img width="468" height="237" alt="Screenshot 2026-11-18 091429" src="https://github.com/user-attachments/assets/f549c0ee-2b4c-432e-895e-eedc07cd76e1" />
 
-## RESULT:
+
+ * Use the Inspect (Measure) feature to verify the dimensions of the base sketch (420 mm overall length, 300 mm center distance, R60 mm, and Ø40 mm holes).
+
+ * After finishing the sketch, use the Finish Sketch option to finalize the base sketch.
+<img width="467" height="151" alt="Screenshot 2026-11-26 194847" src="https://github.com/user-attachments/assets/3cc30c6e-3128-4b2c-8dfd-85a39105bc19" />
+
+
+ * Use the Extrude option (E) to convert the base sketch into a 3D solid flange by extruding it upwards to the required thickness (New Body).
+<img width="487" height="630" alt="Screenshot 2026-11-18 091554" src="https://github.com/user-attachments/assets/fbc30374-1d19-4758-8e19-0cdca4a58aa7" />
+
+
+ * Select the Create Sketch icon again, choose the XZ (Front) Plane, and use Center Point Arc and Line tools to draw the central semi-circular arch of radius R110 mm (height 110 mm). Click Finish Sketch and use Extrude (Symmetric, whole length 150 mm, Join operation) to create the central arched body.
+
+ * Create a sketch on the front vertical face of the arched block, draw a centered 2-Point Rectangle of width 120 mm and height 60 mm from the bottom edge, click Finish Sketch, and use Extrude (All, Cut operation) to form the inner rectangular slot.
+
+ * Construct an Offset Plane at 110 mm above the XY (Top) Plane, sketch a Ø20 mm circle at the origin, click Finish Sketch, and use Extrude (Cut operation) downwards into the inner slot to create the top central hole.
+
+
+OUTPUT:
+<img width="720" height="622" alt="image" src="https://github.com/user-attachments/assets/e6b926fd-17c7-41f0-8b20-306443b886b7" />
+
+
+
+RESULT:
+![Uploading Screenshot 2026-12-02 103504.png…]()
+
 Thus, 3D model is created from orthographic projection.
-
-
 
